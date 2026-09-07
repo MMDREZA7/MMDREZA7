@@ -2,20 +2,15 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=ETHAN&fontSize=70&fontAlignY=35&animation=fadeIn&fontColor=ffffff&color=0:111111,100:242424" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Frontend+Developer;Flutter+Developer;Computer+Engineering+Student;Always+Learning+%26+Building" alt="Typing SVG" />
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1200&color=FFFFFF&center=true&vCenter=true&width=650&lines=Frontend+Developer;Flutter+Developer;Computer+Engineering+Student;Always+Learning+%26+Building" alt="Typing Animation"/>
+
+<br><br>
+
+<a href="https://github.com/MMDREZA7">
+  <img src="https://komarev.com/ghpvc/?username=MMDREZA7&style=flat-square&color=555555&label=PROFILE+VIEWS" alt="Profile Views"/>
 </a>
-
-<br/>
-
-<p>
-  <a href="https://github.com/MMDREZA7">
-    <img src="https://komarev.com/ghpvc/?username=MMDREZA7&style=flat-square&color=grey" alt="Profile Views"/>
-  </a>
-  <a href="https://github.com/MMDREZA7?tab=followers">
-    <img src="https://img.shields.io/github/followers/MMDREZA7?style=flat-square&color=grey&label=Followers" alt="Followers"/>
-  </a>
-</p>
 
 </div>
 
@@ -25,10 +20,11 @@
 
 I'm a **21-year-old Frontend Developer** and **Computer Engineering student** at **Pouyesh University**.
 
-I mainly focus on building modern and practical applications with **Flutter, React, and Vue**.
-I also have experience with **Python, FastAPI, APIs, automation, testing, and web technologies**.
+My main focus is **Frontend Development**, especially building modern and practical applications with **Flutter, React, and Vue**.
 
-I'm always trying to learn something new, improve my skills, and turn ideas into real projects.
+I also have experience with **Python, FastAPI, REST APIs, automation, testing, Selenium, and Playwright**.
+
+I enjoy learning new technologies, building projects, solving problems, and turning ideas into real applications.
 
 ---
 
@@ -36,64 +32,43 @@ I'm always trying to learn something new, improve my skills, and turn ideas into
 
 <div align="center">
 
-### Languages & Frameworks
+### 💻 Languages & Frameworks
 
-<a href="https://flutter.dev">
-  <img src="https://skillicons.dev/icons?i=flutter" height="50"/>
-</a>
-<a href="https://dart.dev">
-  <img src="https://skillicons.dev/icons?i=dart" height="50"/>
-</a>
-<a href="https://react.dev">
-  <img src="https://skillicons.dev/icons?i=react" height="50"/>
-</a>
-<a href="https://vuejs.org">
-  <img src="https://skillicons.dev/icons?i=vue" height="50"/>
-</a>
-<a href="https://www.python.org">
-  <img src="https://skillicons.dev/icons?i=python" height="50"/>
-</a>
-<a href="https://www.typescriptlang.org">
-  <img src="https://skillicons.dev/icons?i=typescript" height="50"/>
-</a>
-<a href="https://fastapi.tiangolo.com">
-  <img src="https://skillicons.dev/icons?i=fastapi" height="50"/>
-</a>
-<a href="https://isocpp.org">
-  <img src="https://skillicons.dev/icons?i=cpp" height="50"/>
-</a>
+<br>
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=flutter,dart,react,vue,python,typescript,fastapi,cpp" height="55" alt="Languages and Frameworks"/>
 
-### Web
+<br><br>
 
-<img src="https://skillicons.dev/icons?i=html,css,js" height="50"/>
+### 🌐 Web Development
 
-<br/><br/>
+<br>
 
-### Tools
+<img src="https://skillicons.dev/icons?i=html,css,js" height="55" alt="Web Technologies"/>
 
-<img src="https://skillicons.dev/icons?i=git,github,postman" height="50"/>
+<br><br>
 
-<br/><br/>
+### 🔧 Tools
 
-### Automation & Testing
+<br>
 
-<img src="https://cdn.simpleicons.org/selenium/43B02A" height="45"/>
-&nbsp;
-<img src="https://cdn.simpleicons.org/playwright/2EAD33" height="45"/>
+<img src="https://skillicons.dev/icons?i=git,github,postman" height="55" alt="Development Tools"/>
 
-<br/><br/>
+<br><br>
 
-### Design & Productivity
+### 🧪 Automation & Testing
 
-<img src="https://cdn.simpleicons.org/adobephotoshop/31A8FF" height="45"/>
-&nbsp;
-<img src="https://cdn.simpleicons.org/adobepremierepro/9999FF" height="45"/>
-&nbsp;
-<img src="https://cdn.simpleicons.org/microsoftpowerpoint/B7472A" height="45"/>
-&nbsp;
-<img src="https://cdn.simpleicons.org/microsoftword/2B579A" height="45"/>
+<br>
+
+<img src="https://skillicons.dev/icons?i=selenium,playwright" height="55" alt="Automation and Testing"/>
+
+<br><br>
+
+### 🎨 Design & Productivity
+
+<br>
+
+<img src="https://skillicons.dev/icons?i=ps,pr,ppt,word" height="55" alt="Design and Productivity"/>
 
 </div>
 
@@ -103,55 +78,145 @@ I'm always trying to learn something new, improve my skills, and turn ideas into
 
 <div align="center">
 
+<table>
+<tr>
+
+<td width="50%" align="center">
+
+### 📖 Faleh Hafez
+
+A Flutter application focused on Hafez fortune telling and poetry.
+
+<br>
+
+**Flutter · Dart · API**
+
+<br><br>
+
 <a href="https://github.com/MMDREZA7/only_faleh_hafez">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MMDREZA7&repo=only_faleh_hafez&theme=transparent&hide_border=true" />
+  <img src="https://img.shields.io/badge/View_Project-111111?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
+</td>
+
+<td width="50%" align="center">
+
+### 💰 Expense Tracker
+
+A simple application for managing and tracking personal expenses.
+
+<br>
+
+**Flutter · Dart**
+
+<br><br>
 
 <a href="https://github.com/MMDREZA7/expense_tracker">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MMDREZA7&repo=expense_tracker&theme=transparent&hide_border=true" />
+  <img src="https://img.shields.io/badge/View_Project-111111?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" align="center">
+
+### ✅ Habit Tracker
+
+A Flutter application for managing and tracking daily habits.
+
+<br>
+
+**Flutter · Dart**
+
+<br><br>
 
 <a href="https://github.com/MMDREZA7/habit_tracker">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MMDREZA7&repo=habit_tracker&theme=transparent&hide_border=true" />
+  <img src="https://img.shields.io/badge/View_Project-111111?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
+</td>
+
+<td width="50%" align="center">
+
+### 👟 Shoe Shop
+
+A project created as a practical programming project.
+
+<br>
+
+**C++**
+
+<br><br>
 
 <a href="https://github.com/MMDREZA7/shoe_shop">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MMDREZA7&repo=shoe_shop&theme=transparent&hide_border=true" />
+  <img src="https://img.shields.io/badge/View_Project-111111?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" align="center">
+
+### 🎾 Tennis Match Calculator
+
+A project for calculating tennis match results.
+
+<br>
+
+**Dart**
+
+<br><br>
 
 <a href="https://github.com/MMDREZA7/tennis_match_calculator">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MMDREZA7&repo=tennis_match_calculator&theme=transparent&hide_border=true" />
+  <img src="https://img.shields.io/badge/View_Project-111111?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
+</td>
+
+<td width="50%" align="center">
+
+### ⚛️ Add Task
+
+A task management project built with React.
+
+<br>
+
+**React · JavaScript**
+
+<br><br>
 
 <a href="https://github.com/MMDREZA7/Add_Task-React">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MMDREZA7&repo=Add_Task-React&theme=transparent&hide_border=true" />
+  <img src="https://img.shields.io/badge/View_Project-111111?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-</div>
+</td>
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=MMDREZA7&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" height="180"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MMDREZA7&layout=compact&hide_border=true&theme=transparent&langs_count=8" height="180"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=MMDREZA7&theme=transparent&hide_border=true" />
+</tr>
+</table>
 
 </div>
 
 ---
 
-## 📈 Activity
+## 📊 GitHub
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MMDREZA7&theme=github-compact&hide_border=true&area=true" width="95%"/>
+<a href="https://github.com/MMDREZA7">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MMDREZA7&theme=dark&hide_border=true" alt="GitHub Streak"/>
+</a>
+
+<br><br>
+
+<a href="https://github.com/MMDREZA7?tab=repositories">
+  <img src="https://img.shields.io/badge/View_All_Repositories-111111?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
+</a>
 
 </div>
 
@@ -162,19 +227,25 @@ I'm always trying to learn something new, improve my skills, and turn ideas into
 <div align="center">
 
 <a href="https://github.com/MMDREZA7">
-  <img src="https://skillicons.dev/icons?i=github" height="45"/>
+  <img src="https://skillicons.dev/icons?i=github" height="50" alt="GitHub"/>
 </a>
-&nbsp;&nbsp;
+
+&nbsp;&nbsp;&nbsp;
+
 <a href="https://www.instagram.com/m_m_d_r_e_z_a/">
-  <img src="https://skillicons.dev/icons?i=instagram" height="45"/>
+  <img src="https://skillicons.dev/icons?i=instagram" height="50" alt="Instagram"/>
 </a>
-&nbsp;&nbsp;
+
+&nbsp;&nbsp;&nbsp;
+
 <a href="https://t.me/MRH_DV">
-  <img src="https://cdn.simpleicons.org/telegram/26A5E4" height="45"/>
+  <img src="https://cdn.simpleicons.org/telegram/26A5E4" height="50" alt="Telegram"/>
 </a>
-&nbsp;&nbsp;
+
+&nbsp;&nbsp;&nbsp;
+
 <a href="mailto:mheidari831003.game@gmail.com">
-  <img src="https://cdn.simpleicons.org/gmail/EA4335" height="45"/>
+  <img src="https://cdn.simpleicons.org/gmail/EA4335" height="50" alt="Email"/>
 </a>
 
 </div>
@@ -189,7 +260,7 @@ I'm always trying to learn something new, improve my skills, and turn ideas into
 
 **Where there is a will, there is a way.**
 
-<br/>
+<br><br>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:242424,100:111111" width="100%"/>
 
