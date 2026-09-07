@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=ATHAN&fontSize=70&fontAlignY=35&animation=fadeIn&fontColor=ffffff&color=0:111111,100:242424" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=ETHAN&fontSize=70&fontAlignY=35&animation=fadeIn&fontColor=ffffff&color=0:111111,100:242424" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Frontend+Developer;Flutter+Developer;Computer+Engineering+Student;Always+Learning+%26+Building" alt="Typing SVG" />
