@@ -4,7 +4,7 @@
 
 <br>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1200&color=FFFFFF¢er=true&vCenter=true&width=650&lines=Frontend+Developer;Flutter+Developer;Computer+Engineering+Student;Always+Learning+%26+Building" alt="Typing Animation" /></a>
+<a href="https://github.com/MMDREZA7"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1200&color=FFFFFF¢er=true&vCenter=true&width=650&lines=Frontend+Developer;Flutter+Developer;Computer+Engineering+Student;Always+Learning+%26+Building" alt="Typing Animation" /></a>
 
 <br><br>
 
@@ -244,9 +244,9 @@ A task management project built with React.
 
 <a href="https://mmdreza7.github.io/Ethan_Portfolio/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./Ethan_Logo_white.png">
-    <source media="(prefers-color-scheme: light)" srcset="./Ethan_Logo_black.png">
-    <img alt="Portfolio" src="./Ethan_Logo_black.png" height="50">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MMDREZA7/MMDREZA7/main/Ethan_Logo_white.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MMDREZA7/MMDREZA7/main/Ethan_Logo_black.png">
+    <img alt="Portfolio" src="https://raw.githubusercontent.com/MMDREZA7/MMDREZA7/main/Ethan_Logo_black.png" height="50">
   </picture>
 </a>
 
