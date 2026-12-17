@@ -1,20 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220§ion=header&text=ETHAN&fontSize=70&fontAlignY=35&animation=fadeIn&fontColor=ffffff&color=0:111111,100:242424" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220§ion=header&text=ETHAN&fontSize=70&fontAlignY=35&animation=fadeIn&fontColor=ffffff&color=0:111111,100:242424" width="100%" />
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1200&color=FFFFFF¢er=true&vCenter=true&width=650&lines=Frontend+Developer;Flutter+Developer;Computer+Engineering+Student;Always+Learning+%26+Building" alt="Typing Animation"/>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1200&color=FFFFFF¢er=true&vCenter=true&width=650&lines=Frontend+Developer;Flutter+Developer;Computer+Engineering+Student;Always+Learning+%26+Building" alt="Typing Animation" /></a>
 
 <br><br>
 
-<a href="https://mmdreza7.github.io/Ethan_Portfolio/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
-  
-<a href="https://github.com/MMDREZA7">
-  <img src="https://komarev.com/ghpvc/?username=MMDREZA7&style=for-the-badge&color=555555&label=PROFILE+VIEWS" alt="Profile Views"/>
-</a>
+<a href="https://mmdreza7.github.io/Ethan_Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>  <a href="https://github.com/MMDREZA7"><img src="https://komarev.com/ghpvc/?username=MMDREZA7&style=for-the-badge&color=555555&label=PROFILE+VIEWS" alt="Profile Views" /></a>
 
 </div>
 
