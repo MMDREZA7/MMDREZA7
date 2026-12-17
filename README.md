@@ -244,30 +244,16 @@ A task management project built with React.
 
 ---
 
-## 📊 GitHub
-
-<div align="center">
-
-<a href="https://github.com/MMDREZA7">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MMDREZA7&theme=dark&hide_border=true" alt="GitHub Streak"/>
-</a>
-
-<br><br>
-
-<a href="https://github.com/MMDREZA7?tab=repositories">
-  <img src="https://img.shields.io/badge/View_All_Repositories-111111?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
-</a>
-
-</div>
-
----
-
 ## 🌐 Connect With Me
 
 <div align="center">
 
 <a href="https://mmdreza7.github.io/Ethan_Portfolio/">
-  <img src="https://cdn.simpleicons.org/googlechrome/4285F4" height="50" alt="Portfolio"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./Ethan_Logo_white.png">
+    <source media="(prefers-color-scheme: light)" srcset="./Ethan_Logo_black.png">
+    <img alt="Portfolio" src="./Ethan_Logo_black.png" height="50">
+  </picture>
 </a>
 
    
