@@ -1,0 +1,28 @@
+<svg width="680" height="76" viewBox="0 0 680 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="q-bg" x1="0" y1="0" x2="680" y2="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="q-accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="678" height="74" rx="14" fill="url(#q-bg)" stroke="#334155" stroke-width="1"/>
+  <rect x="18" y="18" width="4" height="40" rx="2" fill="url(#q-accent)">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="38" y="34" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" letter-spacing="1.8">
+    MINDSET
+  </text>
+  <text x="38" y="56" fill="#F8FAFC" font-family="'Fira Code', 'JetBrains Mono', Consolas, monospace" font-size="16" font-weight="500">
+    “Where there is a will, there is a way.”
+    <tspan fill="#38BDF8">
+      _
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+    </tspan>
+  </text>
+</svg>
